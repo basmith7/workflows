@@ -62,7 +62,5 @@ see the diff). A Node major bump lands here first (the `FROM` lines, and `node-c
   It copies `.npmrc`, so every app needs one, even if it only names the registry.
 - The entrypoint runs `prisma migrate deploy` on every start. It also runs the seed when
   `SEED_ON_START=1`.
-- The two `# TEMP: revert when nodejs/node#66871 ships` lines (and their marker) go from every
-  app at once when the Node fix lands.
 
 `tests/check-drift.test.sh` tests the checker against fixture apps made from the live template.
